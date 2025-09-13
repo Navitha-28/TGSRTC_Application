@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <center>
+        <img src = "https://tgsrtc.telangana.gov.in/images/uploads/TGSRTC_logo_1_84315be041.webp" alt="" width = "80">
+        <h1>TELANGANA STATE ROAD TRANSPORT CORPORATION</h1>
+        <h1>GENERAL BUS PASS APPLICATION</h1>
+    </center>
+        <form action = "./index2.html" autocomplete = "off">
+            
+            <fieldset style = "width: 800px; margin: auto; display: block;">
+                <legend>Applicant Details</legend>
+                <label for="name">Name</label>
+                <input type = "text" id = "name" name = "Name">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                <label for="fathername">Father's/Guardian's Name</label>
+                <input type = "text" id = "fathernamename" name = "FatherName"><br><br>
+                <label for="dob">Date of birth</label>
+                <input type = "date" id = "dob" name = "DOB">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                <label >Gender</label>
+                <input type = "radio" id = "female" name = "Gender" value="Female">
+                <label for="female">Female</label>
+                <input type = "radio" id = "male" name = "Gender" value="Male">
+                <label for="male">Male</label><br><br>
+                <label>Ages As on:</label>
+                <input type = "checkbox" id="years" name ="years" value = "Year(s)">
+                <label for = "years">Year(s)</label>
+                <input type = "checkbox" id="months" name ="months" value = "Month(s)">
+                <label for = "months">Month(s)</label>
+                <input type = "checkbox" id="day" name ="day" value = "Day(s)">
+                <label for = "day">Day(s)</label>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                <label for="aadhaar">Aadhaar No</label>
+                <input type="tel" id = "aadhaar" name ="Aadhaar"><br><br>
+                <label for = "whatsapp no">WhatsApp No</label>
+                <input type = "tel" id ="whatsapp no" name = "whatsapp no">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                <label for="email">E-mail Id</label>
+                <input type = "email" id = "email" name = "email"><br><br>
+                <label>Photo</label>
+                
+                <input type = "file" multiple accept = ".pdf,.jpg">
+               
+            </fieldset ><br>
+
+            <fieldset style = "width: 800px; margin: auto; display: block;">
+                <legend>Residential Address Details</legend>
+                <label for = "Address">Applicant's Address</label>
+                <textarea name = "address" id = "address" rows = "5" columns = "20"></textarea>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                <label>District</label>
+                <select name = "district">
+                    <option value = "HYDERABAD">HYDERABAD</option>
+                    <option value="RANGAREDDY">RANGAREDDY</option>
+                    <option value="MEDCHEL">MEDCHEL</option>
+                </select><br><br>
+                <label>Mandal</label>
+                <select name = "mandal">
+                    <option value = "HYDERABAD">HYDERABAD</option>
+                    <option value="RANGAREDDY">RANGAREDDY</option>
+                    <option value="MEDCHEL">MEDCHEL</option>
+                </select>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                <label>Village</label>
+                <select name = "village">
+                    <option value = "HYDERABAD">HYDERABAD</option>
+                    <option value="RANGAREDDY">RANGAREDDY</option>
+                    <option value="MEDCHEL">MEDCHEL</option>
+                </select><br><br>
+                <label>Pincode</label>
+                <input type = "text" name = "pincode">
+
+            </fieldset><br>
+    
+            <fieldset style = "width: 800px; margin: auto; display: block;">
+                <legend>Pass Type Details</legend>
+                <label for ="place" >City</label>
+                <select name = "city" id = "place">
+                    <option value="Hyderabad">Hyderabad</option>
+                    <option value="RANGAREDDY">RANGAREDDY</option>
+                    <option value="MEDCHEL">MEDCHEL</option>
+                </select><br><br>
+                <label for="passtype">Pass Type</label>
+                <select name = "pass type" id = "passtype">
+                    <option value = "" disabled selected>----select----</option>
+                    <option value="GREATER PASS">GREATER PASS</option>
+                    <option value = "ORDINARY PASS">ORDINARY PASS</option>
+                    <option value = "METRO EXPRESS PASS">METRO EXPRESS PASS</option>
+                </select>
+            </fieldset><br>
+
+            <fieldset style = "width: 800px; margin: auto; display: block;">
+                <legend>Mode of Payment & Pass Collection</legend>
+                <label>Payment Mode</label>
+                <select name = "payment">
+                    <option value="Select Payment Mode">select Payment Mode</option>
+                    <option value = "Payment at Counter">Payment at Counter</option>
+                </select><br><br>
+                <label >Pass Delivery Mode</label>
+                <select name = "pass collection">
+                    <option value = "Select Pass Delivery Mode">Select Pass Delivery Mode</option>
+                    <option value = "At Counter">At Counter</option>
+                </select><br><br>
+                <label>Center at which you want to Collect Pass</label>
+                <select name = "center">
+                    <option value ="" disabled selected>----Select----</option>
+                    <option value ="">RTC ABIDS -- HYD [21/07/2025]</option>
+                    <option value="">RTC CBS -- HYD [21/07/2025]</option>
+                    <option value = "">RTC ECIL -- HYD [21/07/2025]</option>
+                    <option value="">RTC KPHB -- HYD [21/07/2025]</option>
+                </select>
+            </fieldset><br>
+           <center> 
+            <textarea value = "CHVq73" style = "color: white; background-color: #a80000; text-align: center;font-size:15px;" rows = "2">CHVq73</textarea>
+            <img src="https://vectorified.com/images/feedback-loop-icon-23.png" alt="" width = "60px"><br><br>
+            <input type = "text" name = "capcha"><br><br>
+            <button style = "background-color:palevioletred; color:white;font-weight:bold;">Submit</button>
+           </center>
+        </form>
+    
+</body>
+</html>
